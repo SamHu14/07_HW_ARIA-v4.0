@@ -1,0 +1,99 @@
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+C:\CODE\114-2_RS\7_HW\scripts\ARIA_v4.py:196: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  poly = points_series.unary_union.convex_hull
+
+[Captain's Log]: 讀取收容所風險資料與 花蓮市 行政邊界...
+
+[Captain's Log]: 從已存檔的 GraphML 讀取路網 (避免重複下載)...
+
+[Captain's Log]: 計算之間中心性 (Betweenness Centrality) 尋找瓶頸節點...
+
+[Captain's Log]: 對瓶頸節點進行空間連接 (Nearest)，附加 Week 4 地形風險 (Shelter Proxy)...
+
+[Captain's Log]: Top 5 瓶頸路口名單：
+
+[Captain's Log]:   排名 1: 點位ID 601584076 | 中心性 0.3234 | 代用地形風險: 高風險
+
+[Captain's Log]:   排名 2: 點位ID 929962785 | 中心性 0.3093 | 代用地形風險: 極高風險
+
+[Captain's Log]:   排名 3: 點位ID 1054656617 | 中心性 0.2820 | 代用地形風險: 極高風險
+
+[Captain's Log]:   排名 4: 點位ID 1056489730 | 中心性 0.2792 | 代用地形風險: 極高風險
+
+[Captain's Log]:   排名 5: 點位ID 1054656677 | 中心性 0.2778 | 代用地形風險: 高風險
+
+[Captain's Log]: 導入 Kriging Rainfall 資料套用動態擁擠路況參數...
+
+[Captain's Log]: 選定 5 個設施計算災前災後 5分/10分 等時圈並產出收縮表...
+
+[Captain's Log]: Accessibility Impact Table:
+----------------------------------------------------------------------------------------------------
+Facility  Pre-Disaster 5min (km2)  Post-Disaster 5min (km2)  Shrinkage 5min %  Pre-Disaster 10min (km2)  Post-Disaster 10min (km2)  Shrinkage 10min %
+豐南社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+     玉寶宮                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+永豐社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+富里老人文康中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+石平社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+----------------------------------------------------------------------------------------------------
+
+[Captain's Log]: 產出 AI 輔助支援用的 Prompt...
+
+[AI Strategy Briefing Prompt] （可以直接複製給 ChatGPT/Gemini）：
+============================================================
+You are a transportation advisor at Hualien County Disaster Prevention Command Center.
+Below are the road network analysis results from Typhoon Fung-wong (鳳凰颱風):
+
+Top 5 Bottleneck Nodes: Node 601584076 (Risk: 高風險, Centrality: 0.3234); Node 929962785 (Risk: 極高風險, Centrality: 0.3093); Node 1054656617 (Risk: 極高風險, Centrality: 0.2820); Node 1056489730 (Risk: 極高風險, Centrality: 0.2792); Node 1054656677 (Risk: 高風險, Centrality: 0.2778)
+Accessibility Impact Table:
+Facility  Pre-Disaster 5min (km2)  Post-Disaster 5min (km2)  Shrinkage 5min %  Pre-Disaster 10min (km2)  Post-Disaster 10min (km2)  Shrinkage 10min %
+豐南社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+     玉寶宮                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+永豐社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+富里老人文康中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+石平社區活動中心                     7.09                      7.09               0.0                      26.3                       26.3                0.0
+Isolated Facilities: None
+
+In professional disaster-prevention language, please provide:
+1. Priority road segments to clear (with reasoning)
+2. Alternative rescue methods for isolated areas
+3. Resource allocation recommendations
+============================================================
+
+[Captain's Log]: ARIA v4 測試腳本運行完成！
